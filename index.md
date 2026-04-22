@@ -2,11 +2,11 @@
 layout: default
 ---
 
-# Your Name
+# Omar Salman
 
 ## About
 
-I am a recent graduate in [Computer Science / Electrical Engineering] from [University Name] in Jordan. I am building expertise in applied AI and ML systems through the AI.SPIRE program. I am most interested in [your areas of interest — e.g., NLP, computer vision, data engineering, deployment].
+AI/ML Engineer with hands-on experience in building intelligent systems and full-stack applications. Currently working as a Developer at the Global Academy for Digital Health, contributing to real-world digital health platforms. Skilled in machine learning, data pipelines, and modern web technologies, with a strong interest in building and deploying AI solutions that solve real-world problems.
 
 ---
 
@@ -14,105 +14,113 @@ I am a recent graduate in [Computer Science / Electrical Engineering] from [Univ
 
 ### Foundations
 
-**Git, Environment Setup & Collaboration**
+**Data Pipelines & System Development**
 
-- **Environment & Git Workflows** — Set up a reproducible Python development environment and practiced branching, merging, and pull request workflows.
-  - Repo: [your-repo-link](#)
-  - Skills: Git, GitHub, VS Code, virtual environments, branch management
+- **Retail Data Pipeline** — Built an end-to-end data pipeline for cleaning, transforming, and validating structured retail data.
+  - Repo: https://github.com/OMARSALMAN1510/m2-l2-data-pipeline-OMARSALMAN1510
+  - Skills: Python, pandas, data pipelines
 
-- **Team Collaboration Pipeline** — Collaborated on a shared repository using feature branches and code review, resolving merge conflicts and maintaining a clean commit history.
-  - Repo: [your-repo-link](#)
-  - Skills: Git collaboration, pull requests, code review, merge conflict resolution
+- **PyTorch ML Model** — Implemented and trained machine learning models using PyTorch with custom training loops and evaluation.
+  - Repo: https://github.com/OMARSALMAN1510/m2-i2-pytorch-OMARSALMAN1510
+  - Skills: PyTorch, neural networks, model training
 
-**Data Pipelines & PyTorch Fundamentals**
+**SQL & Data Engineering**
 
-- **Data Pipeline** — Built an end-to-end data loading and preprocessing pipeline using pandas, with validation checks and reproducible outputs.
-  - Repo: [your-repo-link](#)
-  - Skills: Python, pandas, data cleaning, pipeline design
+- **SQL Analytics Project** — Designed and executed SQL queries for business insights and structured data analysis.
+  - Repo: https://github.com/OMARSALMAN1510/m3-l3-sql-analytics-OMARSALMAN1510
+  - Skills: SQL, PostgreSQL, data analysis
 
-- **PyTorch Model** — Implemented a neural network training loop in PyTorch, including data loading, forward/backward passes, and evaluation metrics.
-  - Repo: [your-repo-link](#)
-  - Skills: PyTorch, tensor operations, training loops, model evaluation
+- **ETL Pipeline System** — Developed a structured ETL pipeline with validation and transformation for production-ready datasets.
+  - Repo: https://github.com/OMARSALMAN1510/m3-i3-etl-pipeline-OMARSALMAN1510-1
+  - Skills: ETL, Python, data validation
 
-**Relational Databases & SQL**
+**Data Visualization**
 
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: SQL, PostgreSQL, data modeling
+- **Descriptive Analytics** — Performed exploratory data analysis and visualization to extract meaningful insights.
+  - Repo: https://github.com/OMARSALMAN1510/m4-l4-descriptive-analytics-OMARSALMAN1510
+  - Skills: Matplotlib, EDA, statistics
 
-**Data Visualization & Communication**
-
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: Matplotlib, data storytelling
+- **KPI Dashboard** — Built a dashboard to track and analyze business performance metrics.
+  - Repo: https://github.com/OMARSALMAN1510/m4-i4-kpi-dashboard-OMARSALMAN1510
+  - Skills: dashboards, analytics, reporting
 
 ---
 
 ### Machine Learning & NLP
 
-**Machine Learning Fundamentals**
+- **ML Evaluation Pipeline** — Built a full ML pipeline including preprocessing, model comparison, and cross-validation.
+  - Repo: https://github.com/OMARSALMAN1510/m5-i5a-ml-pipeline-OMARSALMAN1510
+  - Skills: scikit-learn, ML pipelines, evaluation
 
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: scikit-learn, model evaluation
+---
 
-**Natural Language Processing**
+### Real-World Experience
 
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: spaCy, text preprocessing, NLP pipelines
+- **SLH System (Digital Health Platform)** — Contributed to the development and improvement of a real-world healthcare system, including frontend, backend integration, and testing workflows.
+  - Skills: Full-stack development, system integration, debugging
 
-**Deep Learning for NLP**
+- **Autism Chatbot** — Built an AI-based chatbot system integrated with backend services and database.
+  - Skills: AI systems, Node.js, MySQL, chatbot development
 
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: PyTorch, Hugging Face, transformers
+- **POS System (Python)** — Developed a point-of-sale system for generating invoices and managing transactions.
+  - Skills: Python, business logic, database handling
 
 ---
 
 ### Retrieval & Knowledge Graphs
 
-**Retrieval-Augmented Generation**
-
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: Weaviate, RAG pipelines, embeddings
-  - [Read more](projects/sample-project.md) *(optional -- use for projects complex enough to warrant a detail page)*
-
-**Knowledge Graphs**
-
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: Triple stores, SPARQL, knowledge representation
+- **Coming Soon** — Future work in retrieval systems and knowledge graphs.
+  - Skills: embeddings, RAG systems
 
 ---
 
 ### Deployment
 
-**API Development & Containerization**
-
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: FastAPI, Docker, deployment
-
-**Monitoring & Production Systems**
-
-- **Project Name** — One sentence describing what you built.
-  - Repo: [link](#)
-  - Skills: Monitoring, logging, production reliability
+- **Coming Soon** — Future deployment and API-based projects.
+  - Skills: APIs, Docker, deployment
 
 ---
 
 ### Capstone
 
-- **Project Name** — One sentence describing your capstone.
-  - Repo: [link](#)
-  - Skills: Full-stack AI/ML system
+- **Coming Soon** — Final AI system combining ML, backend, and deployment.
+  - Skills: end-to-end AI systems
+
+---
+
+## Experience
+
+- **Developer – Intelligent Informatics Systems**  
+  Global Academy for Digital Health  
+  → Working on real-world digital platforms, system development, and improving healthcare-related applications.
+
+- **Full Stack Developer Trainee**  
+  → Built dynamic web applications using modern frontend and backend technologies.
+
+- **Sales & Customer Interaction Roles**  
+  → Developed strong communication, customer handling, and problem-solving skills in real-world environments.
+
+---
+
+## Education
+
+- **Al-Balqa Applied University**  
+  Bachelor’s in Artificial Intelligence & Robotics
+
+- **MIT Training Program**  
+  Applied AI & Digital Health
+
+---
+
+## Certifications
+
+- **Building Transformer-Based NLP Applications (NVIDIA)**  
+- **AI in Business – Princess Sumaya University**
 
 ---
 
 ## Contact
 
-- **GitHub:** [your-github-username](https://github.com/your-github-username)
-- **LinkedIn:** [your-linkedin-profile](https://linkedin.com/in/your-profile)
-- **Email:** your.email@example.com
+- GitHub: https://github.com/OMARSALMAN1510  
+- LinkedIn: https://www.linkedin.com/in/omar-salman-37a8181a6/  
+- Email: omarsalmanjd@gmail.com
